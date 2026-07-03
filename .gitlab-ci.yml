@@ -1,0 +1,21 @@
+before_script:
+ - apt-get update
+ - apt-get install -y curl
+ - curl -sL https://deb.nodesource.com/setup_9.x | bash
+ - apt-get install -y nodejs
+ - npm i -g typescript
+ - npm install
+ - npm run compile
+
+genDoc:
+ stage: deploy
+ script:
+  - mkdir .public
+  - npm run devDocs
+  - cp -r docs/* .public
+  - mv .public public
+ artifacts:
+  paths:
+   - public
+ only:
+  - master

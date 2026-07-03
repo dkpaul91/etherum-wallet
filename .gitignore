@@ -1,0 +1,5 @@
+/node_modules
+/js
+/ssl
+.vscode/sftp.json
+.env

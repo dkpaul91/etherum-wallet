@@ -1,0 +1,9 @@
+{
+    "apps": [
+        {
+            "name": "proassetz_eth",
+            "script": "npm start",
+            "watch": true
+        }
+    ]
+}
